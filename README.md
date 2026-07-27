@@ -1,2 +1,2 @@
 # mythos-web
-mythos-web
+mythos-web-app
